@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#7d102e">
+<title>for u 😘</title>
+<style>
+:root{--wine:#7d102e;--rose:#c52e58;--pink:#ffe5ec;--cream:#fff8f5;--gold:#d7a94b}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:Georgia,serif;color:#5d1830;background:radial-gradient(circle at 20% 15%,#fff 0 5%,transparent 30%),linear-gradient(135deg,#fff0f3,#f8d5df 55%,#f7e8dc);overflow-x:hidden}
+main{min-height:100vh;display:grid;place-items:center;padding:28px 16px}.scene{width:min(760px,100%);text-align:center}
+.kicker{letter-spacing:.28em;text-transform:uppercase;font:12px Arial,sans-serif;color:#9b5367}
+h1{font-size:clamp(38px,8vw,70px);font-weight:normal;margin:10px 0 4px;color:var(--wine)}.sub{font-style:italic;margin:0 0 22px;color:#94546a}
+.gift{position:relative;margin:0 auto;width:min(340px,85vw);height:300px;display:grid;place-items:center}
+.heart{border:0;background:linear-gradient(145deg,#b71948,#74102d);width:180px;height:165px;transform:rotate(-45deg);border-radius:22px 0 22px 0;box-shadow:0 18px 35px #8b23464a;cursor:pointer;position:relative;transition:.8s}
+.heart:before,.heart:after{content:"";position:absolute;width:180px;height:165px;background:inherit;border-radius:50%}.heart:before{top:-82px;left:0}.heart:after{left:82px;top:0}
+.heart span{position:absolute;z-index:2;transform:rotate(45deg);width:180px;left:0;top:64px;color:white;font:15px Arial,sans-serif;letter-spacing:.1em}
+.gift.open .heart{transform:rotate(-45deg) scale(.55);opacity:.13}
+.tap{font:13px Arial,sans-serif;letter-spacing:.12em;margin-top:5px;color:#87334f}
+.reveal{opacity:0;transform:translateY(20px) scale(.96);pointer-events:none;transition:1s ease;max-height:0;overflow:hidden}
+.opened .reveal{opacity:1;transform:none;pointer-events:auto;max-height:1600px;margin-top:12px}
+.bouquet{font-size:clamp(52px,11vw,90px);line-height:1.25;filter:blur(5px);animation:unblur 2s 1s forwards,turn 1.5s ease-out}
+@keyframes unblur{to{filter:blur(0)}}@keyframes turn{from{transform:rotate(-18deg) scale(.7)}to{transform:rotate(0) scale(1)}}
+.note{font-size:clamp(24px,5vw,38px);font-style:italic;color:var(--wine);margin:8px 0 20px}
+.makeup-title{font:12px Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase;margin:18px 0 12px;color:#91445d}
+.makeup{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:580px;margin:0 auto}
+.item{background:#fffaf8cc;border:1px solid #eac5ce;border-radius:16px;padding:13px 6px;box-shadow:0 8px 20px #8d345015}
+.item .emoji{font-size:30px;display:block;margin-bottom:5px}.item small{font:11px Arial,sans-serif;letter-spacing:.04em;color:#713149}
+.footer{font:12px Arial,sans-serif;margin:22px 0 0;color:#94546a}
+@media(min-width:520px){.makeup{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+<body>
+<main><section class="scene" id="scene">
+<div class="kicker">a little surprise</div>
+<h1>MALAK</h1><p class="sub">made with love, just for you</p>
+<div class="gift" id="gift"><button class="heart" id="open" aria-label="Open your gift"><span>OPEN</span></button></div>
+<div class="tap" id="tap">TAP THE HEART TO OPEN</div>
+<div class="reveal" id="reveal">
+<div class="bouquet" aria-label="Red flower bouquet">🌹💐🌹</div>
+<div class="note">just for you 😘</div>
+<div class="makeup-title">a little beauty collection</div>
+<div class="makeup">
+<div class="item"><span class="emoji">💄</span><small>LIPSTICK</small></div>
+<div class="item"><span class="emoji">🧴</span><small>FOUNDATION</small></div>
+<div class="item"><span class="emoji">✨</span><small>CONCEALER</small></div>
+<div class="item"><span class="emoji">👁️</span><small>MASCARA</small></div>
+<div class="item"><span class="emoji">🎨</span><small>EYESHADOW</small></div>
+<div class="item"><span class="emoji">🌸</span><small>BLUSH</small></div>
+<div class="item"><span class="emoji">💅</span><small>NAIL POLISH</small></div>
+<div class="item"><span class="emoji">🖌️</span><small>BRUSHES</small></div>
+<div class="item"><span class="emoji">🪞</span><small>COMPACT</small></div>
+<div class="item"><span class="emoji">🌷</span><small>PERFUME</small></div>
+<div class="item"><span class="emoji">💗</span><small>LIP GLOSS</small></div>
+<div class="item"><span class="emoji">⭐</span><small>HIGHLIGHTER</small></div>
+</div>
+<p class="footer">A bouquet and a little sparkle, especially for you.</p>
+</div>
+</section></main>
+<script>
+const scene=document.getElementById('scene'),gift=document.getElementById('gift'),tap=document.getElementById('tap');
+document.getElementById('open').addEventListener('click',()=>{
+ scene.classList.add('opened');gift.classList.add('open');tap.textContent='YOUR GIFT IS OPEN 💗';
+});
+</script>
+</body></html>
